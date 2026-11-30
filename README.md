@@ -1,6 +1,8 @@
-# Parte 1 - Exercícios de Vetores e Processos
+# Listas de Exercícios de Vetores, Processos e Threads
 
-## Vetores Simples
+## Parte 1 - Exercícios de Vetores e Processos
+
+### Vetores Simples
 1. Criar e coletar um vetor [50] inteiro. Calcular e exibir:</p>
    * A média dos valores entre 10 e 200;
    * A soma dos números ímpares.
@@ -14,7 +16,7 @@
    * A quantidade de notas acima do grupo;
    * As posições dos valores abaixo da média do grupo.
      
-## Vetores e Processos
+### Vetores e Processos
 1. Fazer um Python um processo que tenha uma função que retorne o nome do SO. A mesma
 aplicação deve ter um procedimento que chame a saída da função de nome de SO e,
 dependendo do SO (Linux ou Windows) faça a leitura da saída da função PING (parte dela muda
@@ -44,7 +46,7 @@ matar por PID, 3 – para matar por nome e 9 – para encerrar a aplicação)
 
 <br>
 
-# Parte 2 - Exercícios de Vetores e Threads
+## Parte 2 - Exercícios de Vetores e Threads
 1. Fazer uma aplicação que rode 5 Threads que cada uma delas receba um inteiro chamado id
 como parâmetro e imprima no console o texto “Thread #” + id. Antes de imprimir o valor, deve-
 se fazer um sleep de 0.5 segundos.
